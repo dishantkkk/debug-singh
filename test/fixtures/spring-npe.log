@@ -1,0 +1,12 @@
+2027-01-01T13:20:11.482+05:30 ERROR 4121 --- [nio-8080-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.IllegalStateException: Could not place order] with root cause
+
+java.lang.IllegalStateException: Could not place order
+	at com.shop.order.OrderController.place(OrderController.java:28) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.2.1.jar:6.2.1]
+	... 40 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "com.shop.customer.Address.getCity()" because the return value of "com.shop.customer.Customer.getAddress()" is null
+	at java.base/java.util.Optional.map(Optional.java:260) ~[na:na]
+	at com.shop.order.OrderService.shippingCity(OrderService.java:42) ~[classes/:na]
+	at com.shop.order.OrderService.place(OrderService.java:31) ~[classes/:na]
+	... 41 common frames omitted

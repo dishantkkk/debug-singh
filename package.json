@@ -1,0 +1,15 @@
+{
+  "name": "debug-singh",
+  "version": "0.1.0",
+  "description": "A detective duck that files an FIR against your bugs. Explains Java, Spring Boot, Kafka, Docker and database errors with real fixes and bad jokes.",
+  "type": "module",
+  "bin": { "debug-singh": "src/cli.js" },
+  "files": ["src", "assets"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["debugging", "cli", "java", "spring-boot", "kafka", "docker", "stack-trace", "rubber-duck", "error"],
+  "author": "Dishant Kushwaha (https://github.com/dishantkkk)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/dishantkkk/debug-singh.git" },
+  "optionalDependencies": { "@resvg/resvg-js": "^2.6.2" }
+}
